@@ -1,0 +1,29 @@
+# Środowisko
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.env
+
+# Duże pliki i binarki
+data/raw/*
+!data/**/.gitkeep
+models/*
+!models/.gitkeep
+*.gguf
+*.safetensors
+llama.cpp/
+
+# Wyniki i dane przetworzone: dodamy po zgodzie prowadzącego
+results/
+data/processed/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.bbl
+*.blg
